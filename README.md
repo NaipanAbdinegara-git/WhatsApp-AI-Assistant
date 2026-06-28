@@ -53,7 +53,7 @@ Every incoming WhatsApp message passes through a sequential pipeline before reac
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/username/whatsapp-ai-assistant.git
+git clone https://github.com/NaipanAbdinegara-git/whatsapp-ai-assistant.git
 cd whatsapp-ai-assistant
 npm install
 ```
