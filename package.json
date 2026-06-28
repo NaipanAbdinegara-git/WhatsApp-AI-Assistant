@@ -1,0 +1,27 @@
+{
+  "name": "naipan-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal AI Assistant berbasis WhatsApp (Phase 3 - AI service foundation).",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "npm run build && node --env-file=.env dist/index.js",
+    "start": "node --env-file=.env dist/index.js",
+    "test:gateway": "npm run build && node --env-file=.env dist/index.js gateway-test",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/qrcode-terminal": "^0.12.2",
+    "typescript": "^5.8.0"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc13",
+    "pino": "^10.3.1",
+    "qrcode-terminal": "^0.12.0"
+  }
+}

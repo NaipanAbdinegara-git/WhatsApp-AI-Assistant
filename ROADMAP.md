@@ -1,0 +1,8 @@
+- [x] Phase 1 - Foundation
+- [x] Phase 2 - WhatsApp Bot (Baileys)
+- [x] Phase 3 - AI Provider Abstraction
+- [ ] Phase 4 - Obsidian Memory Integration
+- [ ] Phase 5 - RAG Pipeline
+- [ ] Phase 6 - Tool Calling
+- [ ] Phase 7 - Automation
+- [ ] Phase 8 - Production Hardening

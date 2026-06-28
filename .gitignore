@@ -1,0 +1,27 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Vault contents (user-specific data)
+vault/**
+!vault/.gitkeep
+!vault/Memory/.gitkeep
+
+# WhatsApp session
+sessions/
+
+# Dependencies & build
+node_modules/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Coverage
+coverage/
